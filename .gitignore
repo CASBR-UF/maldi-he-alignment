@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# =========================
+# Data (never commit)
+# =========================
+data/raw
+data/processed/
+
+# Allow folder structure but not contents
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# =========================
+# Results / outputs
+# =========================
+results/
+results_*/
+*.tif
+*.tiff
+*.ome.tif
+*.png
+*.jpg
+
+# =========================
+# ANTs / temp files
+# =========================
+*.nii
+*.nii.gz
+*.mat
+*.h5
+*.log
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
